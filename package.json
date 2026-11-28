@@ -1,0 +1,25 @@
+{
+  "name": "workspace",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test-gemini-config.mjs"
+  },
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fangguanyu121-ops/ai.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/fangguanyu121-ops/ai/issues"
+  },
+  "homepage": "https://github.com/fangguanyu121-ops/ai#readme",
+  "dependencies": {
+    "@ai-sdk/google": "^4.0.128",
+    "ai": "^7.0.184"
+  }
+}
